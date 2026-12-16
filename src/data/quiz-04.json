@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-04",
+  "title": "龍騰英語高一上學期第八課字彙練習，(Set 04)",
+  "heading": "龍騰英語高一上學期第八課字彙練習，(Set 04)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "u________e",
+      "answer": "urge",
+      "sentenceBefore": "Seeing the bright red clearance sign, he felt a sudden ",
+      "sentenceAfter": " to buy a pair of sneakers he did not actually need.",
+      "hint": "名詞「衝動、強烈慾望」，受不定冠詞 a 與形容詞 sudden 修飾，常接不定詞 to V。"
+    },
+    {
+      "id": 2,
+      "clue": "s___t o_f",
+      "answer": "start off",
+      "sentenceBefore": "Many stores ",
+      "sentenceAfter": " the shopping route with fresh flowers and colorful fruits to create a pleasant first impression.",
+      "hint": "片語「以……開始、出發」，主詞為複數名詞 stores，用原形。"
+    },
+    {
+      "id": 3,
+      "clue": "e________l",
+      "answer": "eventual",
+      "sentenceBefore": "Careful store design guides shoppers along a planned path toward their ",
+      "sentenceAfter": " purchase at the counter.",
+      "hint": "形容詞「最終的、結果的」，修飾後方名詞 purchase。"
+    },
+    {
+      "id": 4,
+      "clue": "c__h r______r",
+      "answer": "cash register",
+      "sentenceBefore": "While waiting by the ",
+      "sentenceAfter": " to pay for her groceries, she picked up a travel-sized hand cream.",
+      "hint": "名詞片語「收銀機」，指結帳櫃檯的收銀機。"
+    },
+    {
+      "id": 5,
+      "clue": "o________r",
+      "answer": "offer",
+      "sentenceBefore": "The supermarket is running a special weekend ",
+      "sentenceAfter": " where shoppers get a second box of cereal for half price.",
+      "hint": "名詞「特價優惠、提議」，special offer 意為「特惠活動」。"
+    },
+    {
+      "id": 6,
+      "clue": "t________p",
+      "answer": "trap",
+      "sentenceBefore": "Falling into the ",
+      "sentenceAfter": " of buying items just because they are marked '50% off' can quickly drain your wallet.",
+      "hint": "名詞「陷阱、圈套」，fall into the trap of... 意為「掉入……的陷阱」。"
+    },
+    {
+      "id": 7,
+      "clue": "p________t",
+      "answer": "profit",
+      "sentenceBefore": "After subtracting rent and ingredient costs, the bakery made a modest ",
+      "sentenceAfter": " in its first month.",
+      "hint": "名詞「利潤、收益」，make a profit 意為「賺取利潤」。"
+    }
+  ]
+}

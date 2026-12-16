@@ -1,0 +1,65 @@
+{
+  "slug": "quiz-03",
+  "title": "龍騰英語高一上學期第八課字彙練習，(Set 03)",
+  "heading": "龍騰英語高一上學期第八課字彙練習，(Set 03)",
+  "subtitle": "英語字彙填充題練習",
+  "footerText": "多作答、多練習，讓課文用到的英語單字加深印象。",
+  "questions": [
+    {
+      "id": 1,
+      "clue": "u________e",
+      "answer": "urge",
+      "sentenceBefore": "Consumer experts ",
+      "sentenceAfter": " shoppers to make a written grocery list before entering a supermarket so they avoid overspending.",
+      "hint": "及物動詞「力勸、催促」，常見句型為 urge + 受詞 + to V。"
+    },
+    {
+      "id": 2,
+      "clue": "s________r",
+      "answer": "similar",
+      "sentenceBefore": "The two smartphone models look almost ",
+      "sentenceAfter": " on the outside, but their camera sensors are quite different.",
+      "hint": "形容詞「相似的」，用於連綴動詞 look 之後。"
+    },
+    {
+      "id": 3,
+      "clue": "b________e",
+      "answer": "beverage",
+      "sentenceBefore": "After walking around the mall all afternoon, he stopped at a café to order a cold ",
+      "sentenceAfter": ".",
+      "hint": "名詞「飲料」，置於不定冠詞 a 與形容詞 cold 之後，用單數。"
+    },
+    {
+      "id": 4,
+      "clue": "o________r",
+      "answer": "offer",
+      "sentenceBefore": "Many clothing brands ",
+      "sentenceAfter": " free shipping when your total order exceeds a certain amount.",
+      "hint": "及物動詞「提供」，主詞為複數名詞 brands，用原形動詞。"
+    },
+    {
+      "id": 5,
+      "clue": "t________p",
+      "answer": "trap",
+      "sentenceBefore": "Maze-like store layouts are sometimes designed to ",
+      "sentenceAfter": " shoppers into walking past dozens of promotional shelves before reaching the exit.",
+      "hint": "及物動詞「誘使、困住」，不定詞 to 之後用原形動詞（trap sb. into V-ing）。"
+    },
+    {
+      "id": 6,
+      "clue": "a________e",
+      "answer": "aware",
+      "sentenceBefore": "When shoppers are ",
+      "sentenceAfter": " of common retail tricks, they can make calmer and smarter spending decisions.",
+      "hint": "形容詞「察覺到的、意識到的」，常用搭配為 be aware of...。"
+    },
+    {
+      "id": 7,
+      "clue": "c________r",
+      "answer": "customer",
+      "sentenceBefore": "Every ",
+      "sentenceAfter": " who spends over five hundred dollars today will receive a reusable shopping bag.",
+      "hint": "名詞「顧客、消費者」，置於 Every 之後，用單數。"
+    }
+  ]
+}
